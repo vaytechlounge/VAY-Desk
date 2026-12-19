@@ -1,13 +1,13 @@
 # VAY Desk
 
-A local IT helpdesk and equipment register built with React, FastAPI and PostgreSQL. Version 0.4.0 · [MIT License](LICENSE) · [CI](https://github.com/ohi07/VAY-Desk/actions)
+A local IT helpdesk and equipment register built with React, FastAPI and PostgreSQL. Version 0.4.0 · [MIT License](LICENSE) · [CI](https://github.com/vaytechlounge/VAY-Desk/actions)
 
 ## Start on Windows
 
 With Docker Desktop running in Linux container mode, open PowerShell in a new working directory.
 
 ```powershell
-git clone https://github.com/ohi07/VAY-Desk.git
+git clone https://github.com/vaytechlounge/VAY-Desk.git
 Set-Location VAY-Desk
 if (Test-Path .env) { throw "Existing .env found. Keep it and skip credential generation." }
 @(
